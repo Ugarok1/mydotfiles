@@ -89,10 +89,17 @@ animations {
     slowdown 0.3
 }
 
-// corner radius
+// Corner radius
 window-rule {
     geometry-corner-radius 10
     clip-to-geometry true
+}
+
+// Galculator placement and size
+window-rule {
+    match app-id="(?i)^galculator$"
+    open-floating true
+    default-floating-position x=8 y=8 relative-to="bottom-left"
 }
 
 // binds 
