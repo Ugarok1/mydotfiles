@@ -1,3 +1,7 @@
 .config/mpd/database
 .config/mpd/playlists
 .config/opencode/service.json
+
+# Local service secrets / machine-local state
+.config/systemd/user/graphical-session.target.wants/
+.config/tmux/plugins/
